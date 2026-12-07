@@ -15,20 +15,22 @@
 [![Linux](https://img.shields.io/badge/platform-linux-lightgrey.svg?logo=linux&logoColor=white)](https://kernel.org)
 
 **Python QA Automation Engineer / SDET**  
-Background in Satellite Systems & Field Telecommunications,
-transitioning to Software Quality Assurance.
+Background in Satellite Systems & Field Telecommunications, transitioning to Software Quality Assurance.
 
 ---
 
 ### Focus & Engineering Standards
 
-- **Core:** Python 3.13+, Astral uv, Linux (Bash)
-- **Quality Assurance:** Pytest, Pyright (Strict Mode), Ruff
-- **Methodology:** Strict typing (PEP 484/563), Immutable models
-  (PEP 557), CI/CD Automation & Quality Gates
+- **Core:** Python 3.13+, Astral uv, Linux (CLI/Bash), Kotlin & Android SDK
+- **Quality Assurance:** Pytest, Pyright (Strict Mode), Ruff, JUnit 4, Deterministic Quality Gates
+- **Protocols & Networking:** ONVIF Core, Hikvision SADP, Dahua DHIP, RTSP/RTP, RFC 7616 Digest, Linux ARP/Sockets
+- **Methodology:** Strict typing (PEP 484/563), Immutable models (PEP 557), Zero Comments architecture, CI/CD pipelines
+
+---
 
 ### Projects
 
+- **[pilgrimscan](https://github.com/vvsparrow/pilgrimscan)**:
+  High-performance Android utility engineered for CCTV technicians and system integrators. Parallel Quad Discovery Engine (ONVIF WS-Discovery UDP Multicast, SADP Broadcast, DHIP, Subnet ARP fallback), sub-200ms RTSP player (AndroidX Media3), RFC 7616 Digest Authenticator, universal RTMP provisioning, 60+ Tier-1 unit tests, and R8 binary shrinking (3.0 MB).
 - **[cheatsheet-engine](https://github.com/vvsparrow/cheatsheet-engine)**:
-  Data-driven wallpaper generator with automated typography verification,
-  safe-zone testing, and strict Quality Gates.
+  Data-driven wallpaper generator with automated typography verification, safe-zone testing, and strict Quality Gates.
